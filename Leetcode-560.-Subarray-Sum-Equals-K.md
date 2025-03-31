@@ -34,4 +34,4 @@ Time | O(N) | Single pass through the array with constant-time HashMap operation
 Space | O(N) | In the worst case, all prefix sums are stored in the HashMap.
 
 <div><hr></div><h2><span>Final Thoughts</span></h2><ul data-spread="false"><li><p><span>This solution is </span><span><strong>efficient</strong></span><span> and clean with a time complexity of </span><span><strong>O(N)</strong></span><span>.</span></p></li><li><p><span>The use of </span><span><strong>Prefix Sum</strong></span><span> and a </span><span><strong>HashMap</strong></span><span> is an optimal choice for this problem.</span></p></li><li><p><span>It is a great demonstration of applying mathematical reasoning to reduce time complexity from </span><code><span>O(N^2)</span></code><span> to </span><code><span>O(N)</span></code><span>.</span></p></li></ul><p><span>
-If you liked my explanation, visit my LinkedIn here -> www.linkedin.com/in/arjunvarshney 🚀</span></p>
+If you liked my explanation, visit my LinkedIn here -> www.linkedin.com/in/arjunvarshney </span></p>
